@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="368" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">除了服务器本身，这六样也要钱</text>
+<rect x="30" y="54" width="820" height="38" rx="6" fill="#eef3f9"/>
+<text x="50" y="79" font-size="16" font-weight="700" fill="#1f2d3d">快照</text>
+<text x="230" y="79" font-size="16" fill="#c2410c" font-weight="700">每 GB 每月 $0.05</text>
+<text x="530" y="79" font-size="15" fill="#4a5563">按快照大小算，不用的删掉</text>
+<rect x="30" y="98" width="820" height="38" rx="6" fill="#f7f9fc"/>
+<text x="50" y="123" font-size="16" font-weight="700" fill="#1f2d3d">自动备份</text>
+<text x="230" y="123" font-size="16" fill="#c2410c" font-weight="700">服务器月费的 20%～30%</text>
+<text x="530" y="123" font-size="15" fill="#4a5563">每周备份 20%，每天备份 30%</text>
+<rect x="30" y="142" width="820" height="38" rx="6" fill="#eef3f9"/>
+<text x="50" y="167" font-size="16" font-weight="700" fill="#1f2d3d">保留 IP</text>
+<text x="230" y="167" font-size="16" fill="#c2410c" font-weight="700">每小时 $0.004，约每月 $3</text>
+<text x="530" y="167" font-size="15" fill="#4a5563">不挂在服务器上也收费</text>
+<rect x="30" y="186" width="820" height="38" rx="6" fill="#f7f9fc"/>
+<text x="50" y="211" font-size="16" font-weight="700" fill="#1f2d3d">流量超出</text>
+<text x="230" y="211" font-size="16" fill="#c2410c" font-weight="700">每 GB $0.01</text>
+<text x="530" y="211" font-size="15" fill="#4a5563">账号每月先送 2 TB</text>
+<rect x="30" y="230" width="820" height="38" rx="6" fill="#eef3f9"/>
+<text x="50" y="255" font-size="16" font-weight="700" fill="#1f2d3d">Windows 授权</text>
+<text x="230" y="255" font-size="16" fill="#c2410c" font-weight="700">每个 vCPU 每月 $16</text>
+<text x="530" y="255" font-size="15" fill="#4a5563">Linux 系统没有这笔</text>
+<rect x="30" y="274" width="820" height="38" rx="6" fill="#f7f9fc"/>
+<text x="50" y="299" font-size="16" font-weight="700" fill="#1f2d3d">圣保罗机房</text>
+<text x="230" y="299" font-size="16" fill="#c2410c" font-weight="700">同一款贵 50%</text>
+<text x="530" y="299" font-size="15" fill="#4a5563">其他机房同价</text>
+<text x="440" y="354" text-anchor="middle" font-size="13" fill="#8a94a3">示意图。数字来自 Vultr 公开的方案接口和帮助文档，价格以 Vultr 购买页为准。</text></svg>
